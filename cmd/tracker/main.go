@@ -16,7 +16,6 @@ func main() {
 		Height: 1.87,
 	}
 
-	// дневная активность
 	input := []string{
 		"678,0h50m",
 		"792,1h14m",
@@ -37,7 +36,6 @@ func main() {
 
 	actioninfo.Info(input, &daySteps)
 
-	// // тренировки
 	actions := []string{
 		"3456,Ходьба,3h00m",
 		"something is wrong",
